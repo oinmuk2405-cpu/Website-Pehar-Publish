@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact | PEHAR</title>
+  <meta name="description" content="Write to PEHAR, and find answers about fragrances, candle care, shipping and returns.">
+  <link rel="icon" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=DM+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/components.js"></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+</head>
+<body data-page="contact">
+  <site-header></site-header>
+
+  <main id="main">
+
+    <section class="contact container">
+      <div class="contact__main">
+        <h1>We'd Love to Hear From You.</h1>
+        <p class="lead">Have a question, a thought or a little something you'd like to share? We're listening.</p>
+
+        <form class="contact-form" data-contact-form novalidate>
+          <div class="field">
+            <label for="contact-name">Full name</label>
+            <input id="contact-name" name="name" type="text" autocomplete="name" aria-describedby="contact-name-error">
+            <p class="field__error" id="contact-name-error"></p>
+          </div>
+          <div class="field">
+            <label for="contact-email">Email address</label>
+            <input id="contact-email" name="email" type="email" autocomplete="email" aria-describedby="contact-email-error">
+            <p class="field__error" id="contact-email-error"></p>
+          </div>
+          <div class="field field--wide">
+            <label for="contact-subject">Subject</label>
+            <input id="contact-subject" name="subject" type="text" aria-describedby="contact-subject-error">
+            <p class="field__error" id="contact-subject-error"></p>
+          </div>
+          <div class="field field--wide">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="5" aria-describedby="contact-message-error"></textarea>
+            <p class="field__error" id="contact-message-error"></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Send message</button>
+        </form>
+
+        <div class="contact-success" data-contact-success tabindex="-1" hidden>
+          <h2>Thank you, <span data-contact-name></span>.</h2>
+          <p>Your message passed every check. This is a demo form, so it has not been sent or stored anywhere.</p>
+          <button class="btn btn--outline" type="button" data-contact-again>Write another message</button>
+        </div>
+      </div>
+
+      <aside class="contact__aside">
+        <img src="assets/images/hero/contact.jpg" alt="A eucalyptus stem in a small vase, casting a shadow on cream cloth" width="1000" height="1250" fetchpriority="high">
+        <!-- EDITABLE PLACEHOLDERS: replace the bracketed text with real details -->
+        <dl class="contact__details">
+          <div><dt>Customer support</dt><dd>[Add support email here]</dd></div>
+          <div><dt>Business hours</dt><dd>[Add business hours here]</dd></div>
+          <div><dt>Follow along</dt><dd>
+            <a class="link" href="https://www.instagram.com/" target="_blank" rel="noopener">Instagram</a>
+            <a class="link" href="https://www.pinterest.com/" target="_blank" rel="noopener">Pinterest</a>
+          </dd></div>
+        </dl>
+      </aside>
+    </section>
+
+    <section class="section section--cream" id="faqs">
+      <div class="container faq">
+        <h2>Frequently Asked Questions</h2>
+        <div class="accordion">
+          <div class="accordion__item" data-accordion-item id="faq-fragrances">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-1">What types of fragrances does PEHAR offer?</button></h3>
+            <div class="accordion__panel" id="answer-1"><div><p>Mostly scented candles, in floral, fruity, woody, spicy, fresh and sweet families. There are also incense sticks, pocket fragrances (sprays, roll-on attars and attar oils) and gift sets. <a class="link" href="shop.html">See everything in the shop</a></p></div></div>
+          </div>
+          <div class="accordion__item" data-accordion-item id="faq-care">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-2">How should I care for my scented candle?</button></h3>
+            <div class="accordion__panel" id="answer-2"><div><p>Trim the wick before lighting, burn it on a flat, heat-resistant surface, keep it away from draughts and never leave it unattended. <a class="link" href="story.html#candle-care">Read the candle care guide</a></p></div></div>
+          </div>
+          <div class="accordion__item" data-accordion-item id="faq-burn">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-3">How long does a candle burn?</button></h3>
+            <div class="accordion__panel" id="answer-3"><div><p>It depends on the size of the candle, the room and how it is cared for. Each product page shows an approximate burn time, given as sample information for this project.</p></div></div>
+          </div>
+          <div class="accordion__item" data-accordion-item id="faq-store">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-4">How should I store my candles?</button></h3>
+            <div class="accordion__panel" id="answer-4"><div><p>Keep them upright in a cool, dry place, away from direct sunlight, with the lid on. This helps protect the colour and the fragrance.</p></div></div>
+          </div>
+          <div class="accordion__item" data-accordion-item id="faq-gifts">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-5">Do you offer gift sets?</button></h3>
+            <div class="accordion__panel" id="answer-5"><div><p>Yes. There is a candle trio, a keepsake box and a festive hamper. <a class="link" href="shop.html?category=gifts">Explore gifting</a></p></div></div>
+          </div>
+          <div class="accordion__item" data-accordion-item id="faq-difference">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-6">What is the difference between candles and incense?</button></h3>
+            <div class="accordion__panel" id="answer-6"><div><p>A candle releases its fragrance slowly as the wax warms, and suits a long evening. Incense burns for a shorter time and produces visible smoke, so it is best used in a ventilated room.</p></div></div>
+          </div>
+          <div class="accordion__item" data-accordion-item id="faq-support">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-7">How can I contact customer support?</button></h3>
+            <div class="accordion__panel" id="answer-7"><div><p>Use the contact form at the top of this page. As this is a student project, the form is a demonstration and messages are not delivered.</p></div></div>
+          </div>
+        </div>
+
+        <h2>Orders</h2>
+        <div class="accordion">
+          <div class="accordion__item" data-accordion-item id="shipping">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-8">Shipping information</button></h3>
+            <div class="accordion__panel" id="answer-8"><div><p>PEHAR is a fictional brand, so nothing is shipped. On a live store, this is where delivery areas, times and charges would be listed.</p></div></div>
+          </div>
+          <div class="accordion__item" data-accordion-item id="returns">
+            <h3><button type="button" aria-expanded="false" aria-controls="answer-9">Returns</button></h3>
+            <div class="accordion__panel" id="answer-9"><div><p>No real orders are taken, so there is nothing to return. On a live store, this is where the return window and steps for damaged items would be explained.</p></div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>

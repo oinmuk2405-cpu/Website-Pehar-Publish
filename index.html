@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PEHAR | Indian Fragrance House</title>
+  <meta name="description" content="Scented candles, incense and pocket fragrances inspired by the flowers, fruits, spices and sweets of India.">
+  <link rel="icon" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=DM+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/components.js"></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/scent-finder.js" defer></script>
+</head>
+<body data-page="home">
+  <site-header></site-header>
+
+  <main id="main">
+
+    <!-- 01 Hero -->
+    <section class="hero">
+      <div class="hero__text">
+        <p class="label">A world of Indian fragrances</p>
+        <h1>Bring home a little fragrance.</h1>
+        <p class="lead">Discover fragrances inspired by the aromas of India, the beauty of nature and the memories that stay with us.</p>
+        <div class="btn-row">
+          <a class="btn btn--primary" href="collections.html">Explore collections</a>
+          <a class="btn btn--outline" href="shop.html?category=candles">Shop candles</a>
+        </div>
+        <!-- Filled in by main.js, using the visitor's clock -->
+        <p class="hero__pehar" data-current-pehar></p>
+      </div>
+      <div class="hero__media">
+        <img src="assets/images/hero/home.jpg" alt="An amber PEHAR candle on a round wooden tray, with folded linen and dried flowers in soft daylight" width="1800" height="1100" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- 02 Experience our fragrances -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2>Experience Our Fragrances</h2>
+          <p>Find a fragrance that feels just right for every mood, season and space.</p>
+        </div>
+        <div class="discover">
+          <a class="discover__card" href="collections.html#mood">
+            <img src="assets/images/collections/by-mood.jpg" alt="Three lit amber candles seen from above" width="900" height="1125" loading="lazy">
+            <h3>By mood</h3>
+            <p>Find a scent that reflects how you feel.</p>
+            <span class="link">Explore moods</span>
+          </a>
+          <a class="discover__card" href="collections.html#season">
+            <img src="assets/images/collections/by-season.jpg" alt="A cane basket of oranges and lemons in bright sun" width="900" height="1125" loading="lazy">
+            <h3>By season</h3>
+            <p>Fragrances inspired by the changing seasons.</p>
+            <span class="link">Explore seasons</span>
+          </a>
+          <a class="discover__card" href="collections.html#room">
+            <img src="assets/images/collections/by-room.jpg" alt="A hand placing an amber candle on a wooden shelf" width="900" height="1125" loading="lazy">
+            <h3>By room</h3>
+            <p>Discover scents for every corner of your home.</p>
+            <span class="link">Explore rooms</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 03 The Essence of India -->
+    <section class="section section--mauve">
+      <div class="container">
+        <div class="section-head section-head--wide">
+          <h2 class="display">The Essence of India</h2>
+          <p class="serif-lead">Familiar aromas, treasured memories and the beautiful fragrance of India — captured in every creation.</p>
+        </div>
+        <div class="essence">
+          <article class="essence__card">
+            <img src="assets/images/collections/card-flavours.jpg" alt="Green cardamom pods in a wooden spoon" width="1000" height="1250" loading="lazy">
+            <h3>Flavours of India</h3>
+            <p>Warm spices and familiar aromas inspired by India's kitchens and traditions.</p>
+            <p class="essence__notes">Cardamom, cinnamon, clove, saffron, masala chai</p>
+            <a class="link" href="collections.html#flavours-of-india" aria-label="Explore collection: Flavours of India">Explore collection</a>
+          </article>
+          <article class="essence__card">
+            <img src="assets/images/collections/card-flowers.jpg" alt="White jasmine blossoms against dark leaves" width="1000" height="1250" loading="lazy">
+            <h3>Flowers of India</h3>
+            <p>Delicate floral fragrances inspired by India's gardens and blossoms.</p>
+            <p class="essence__notes">Mogra, rose, marigold, jasmine, champa, tuberose</p>
+            <a class="link" href="collections.html#flowers-of-india" aria-label="Explore collection: Flowers of India">Explore collection</a>
+          </article>
+          <article class="essence__card">
+            <img src="assets/images/collections/card-fruits.jpg" alt="Ripe mangoes sliced on a wooden board" width="1000" height="1250" loading="lazy">
+            <h3>Fruits of India</h3>
+            <p>Fresh, vibrant and familiar aromas inspired by India's seasonal fruits.</p>
+            <p class="essence__notes">Mango, guava, jamun, pomegranate, sweet lime, coconut</p>
+            <a class="link" href="collections.html#fruits-of-india" aria-label="Explore collection: Fruits of India">Explore collection</a>
+          </article>
+          <article class="essence__card">
+            <img src="assets/images/collections/card-mithai.jpg" alt="A platter of Indian sweets with rose petals" width="1000" height="1250" loading="lazy">
+            <h3>Mithai Memories</h3>
+            <p>Sweet fragrances inspired by traditional Indian desserts and festive memories.</p>
+            <p class="essence__notes">Gulab jamun, kaju katli, jalebi, rasmalai, peda, gajar halwa</p>
+            <a class="link" href="collections.html#mithai-memories" aria-label="Explore collection: Mithai Memories">Explore collection</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 04 Bestsellers (cards are drawn by main.js from products.js) -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2>Beloved by Many</h2>
+          <p>Discover the fragrances our customers return to. <a class="link" href="shop.html?highlight=bestseller">See all bestsellers</a></p>
+        </div>
+        <div class="product-grid product-grid--four" data-product-list="mogra-at-dusk, cardamom-and-chai, mango-reverie, rosewood-evening"></div>
+      </div>
+    </section>
+
+    <!-- 05 The Golden Hour Edit: six candles with their own section -->
+    <section class="section section--cream golden" id="golden-hour">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2 class="display">The Golden Hour Edit</h2>
+          <div>
+            <p class="serif-lead">Six candles for the hour when the light turns warm.</p>
+            <a class="link" href="shop.html?collection=golden">Shop the edit</a>
+          </div>
+        </div>
+        <div class="product-grid" data-product-list="kulhad-vanilla, lavender-sandhya, deodar-and-amber, gulab-courtyard, konkan-breeze, dalchini-and-santra"></div>
+      </div>
+    </section>
+
+    <!-- 06 Scent finder (questions are run by scent-finder.js) -->
+    <section class="finder" id="scent-finder" data-finder>
+      <div class="finder__media">
+        <img src="assets/images/hero/scent-finder.jpg" alt="A candle glowing beside a dried stem in a dark brown room" width="1000" height="1250" loading="lazy">
+      </div>
+      <div class="finder__panel">
+        <div data-finder-intro>
+          <h2>Find Your Signature Scent</h2>
+          <p class="serif-lead">Not sure where to begin? Let your mood guide you to a fragrance that feels like you.</p>
+          <button class="btn btn--light" type="button" data-finder-start>Discover your scent</button>
+        </div>
+        <div data-finder-stage hidden></div>
+      </div>
+    </section>
+
+    <!-- 07 Gifting -->
+    <section class="section">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2>Give a Little Fragrance.</h2>
+          <div>
+            <p>Thoughtfully curated fragrances for celebrations, special occasions and the people who make every moment meaningful.</p>
+            <a class="btn btn--terracotta" href="shop.html?category=gifts">Explore gifting</a>
+          </div>
+        </div>
+        <div class="gifting">
+          <a class="gifting__card" href="shop.html?product=keepsake-candle-box">
+            <img src="assets/images/gifting/candle-gift-boxes.jpg" alt="A dark gift box tied with a cream ribbon, beside dried stems" width="1000" height="1000" loading="lazy">
+            <h3>Candle Gift Boxes</h3>
+          </a>
+          <a class="gifting__card" href="shop.html?product=day-and-night-trio">
+            <img src="assets/images/gifting/fragrance-gift-sets.jpg" alt="Hands packing candles into brown gift boxes" width="1000" height="1000" loading="lazy">
+            <h3>Fragrance Gift Sets</h3>
+          </a>
+          <a class="gifting__card" href="shop.html?product=utsav-festive-hamper">
+            <img src="assets/images/gifting/festive-hampers.jpg" alt="Gifts wrapped in gold and black paper with dried flowers" width="1000" height="1000" loading="lazy">
+            <h3>Festive Hampers</h3>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 08 Our story preview -->
+    <section class="story-preview">
+      <div class="container story-preview__grid">
+        <img src="assets/images/story/preview.jpg" alt="A candle maker in an apron pouring wax into a dark jar" width="1100" height="1375" loading="lazy">
+        <div>
+          <h2 class="display">Every Fragrance Holds a Story.</h2>
+          <p>At PEHAR, inspiration comes from the little things — the fragrance of flowers in the morning, the warmth of spices, a familiar festive memory and the quiet comfort of an evening at home.</p>
+          <a class="btn btn--primary" href="story.html">Discover our story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 09 What makes PEHAR special -->
+    <section class="section">
+      <div class="container values">
+        <h2>Made with Thought. Inspired by Nature.</h2>
+        <ul class="values__list">
+          <li>
+            <h3>Thoughtful Fragrance Profiles</h3>
+            <p>Each blend starts with one memory and builds slowly around it, from the first note to the last.</p>
+          </li>
+          <li>
+            <h3>Carefully Chosen Ingredients</h3>
+            <p>Notes are picked for how well they sit together in a room, not only for how they smell in the jar.</p>
+          </li>
+          <li>
+            <h3>Considered Craftsmanship</h3>
+            <p>Jars, wicks and labels are treated as one object, made to look at home on a shelf or a bedside table.</p>
+          </li>
+          <li>
+            <h3>Thoughtful Packaging</h3>
+            <p>Simple boxes and sturdy glass that are worth keeping after the candle is finished.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- 10 Customer stories -->
+    <section class="section section--cream">
+      <div class="container">
+        <div class="section-head section-head--split">
+          <h2>Words That Stay.</h2>
+          <p>Sample reviews, written for this demonstration. They are not from real customers.</p>
+        </div>
+        <div class="reviews">
+          <figure>
+            <blockquote>It smells like the mogra my grandmother kept by her window.</blockquote>
+            <figcaption>Sample review for <a href="shop.html?product=mogra-at-dusk">Mogra at Dusk</a></figcaption>
+          </figure>
+          <figure>
+            <blockquote>I light it at four and somebody always asks if there is tea.</blockquote>
+            <figcaption>Sample review for <a href="shop.html?product=cardamom-and-chai">Cardamom &amp; Chai</a></figcaption>
+          </figure>
+          <figure>
+            <blockquote>Gifted the trio to my sister. She has kept the box and all three jars.</blockquote>
+            <figcaption>Sample review for <a href="shop.html?product=day-and-night-trio">Day &amp; Night Trio</a></figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 Newsletter -->
+    <section class="section newsletter">
+      <div class="container newsletter__grid">
+        <h2>A Little Fragrance in Your Inbox.</h2>
+        <div>
+          <p>Be the first to discover new collections, thoughtful gifting ideas and little moments from PEHAR.</p>
+          <form class="inline-form" data-newsletter novalidate>
+            <label class="visually-hidden" for="home-email">Email address</label>
+            <input id="home-email" type="email" name="email" placeholder="Email address" autocomplete="email">
+            <button type="submit">Subscribe</button>
+            <p class="form-message" data-form-message role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>

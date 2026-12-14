@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shop | PEHAR</title>
+  <meta name="description" content="Shop PEHAR scented candles, incense sticks, pocket fragrances and gift sets.">
+  <link rel="icon" href="assets/icons/favicon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:opsz,wght@6..96,400..600&family=Cormorant+Garamond:ital,wght@0,500;1,400;1,500&family=DM+Sans:wght@400;500&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/components.js"></script>
+  <script src="js/products.js" defer></script>
+  <script src="js/cart.js" defer></script>
+  <script src="js/main.js" defer></script>
+  <script src="js/shop.js" defer></script>
+</head>
+<body data-page="shop">
+  <site-header></site-header>
+
+  <main id="main">
+
+    <!-- View 1: browse all products -->
+    <div data-shop-browse>
+      <section class="page-banner">
+        <img src="assets/images/hero/shop.jpg" alt="Three amber glass candles on brown paper and a slice of wood" width="1800" height="1000" fetchpriority="high">
+        <div class="page-banner__text">
+          <h1>Find Your Fragrance.</h1>
+          <p>Explore candles, incense and pocket fragrances created to bring a little more meaning to everyday moments.</p>
+        </div>
+      </section>
+
+      <section class="shop container" aria-label="Products">
+        <div class="category-tabs" role="group" aria-label="Product category">
+          <button type="button" data-category="all" aria-pressed="true">All Products</button>
+          <button type="button" data-category="candles" aria-pressed="false">Scented Candles</button>
+          <button type="button" data-category="incense" aria-pressed="false">Incense Sticks</button>
+          <button type="button" data-category="pocket" aria-pressed="false">Pocket Fragrances</button>
+          <button type="button" data-category="gifts" aria-pressed="false">Gift Sets</button>
+        </div>
+
+        <div class="shop__layout">
+          <aside class="shop__sidebar" aria-label="Search and filters">
+            <form class="shop-search" data-shop-search role="search">
+              <label for="shop-search">Search the shop</label>
+              <input id="shop-search" type="search" placeholder="Mogra, chai, saffron" autocomplete="off">
+            </form>
+
+            <button class="btn btn--outline btn--full filter-toggle" type="button" data-filter-toggle aria-expanded="false" aria-controls="filters">Filters</button>
+
+            <form class="filters" id="filters" data-filters>
+              <!-- Shown by shop.js when the Pocket Fragrances tab is open -->
+              <fieldset data-format-filter hidden>
+                <legend>Perfume type</legend>
+                <label><input type="checkbox" name="format" value="spray"> Perfume spray</label>
+                <label><input type="checkbox" name="format" value="rollon"> Roll-on attar</label>
+                <label><input type="checkbox" name="format" value="oil"> Attar oil</label>
+              </fieldset>
+              <fieldset>
+                <legend>Price</legend>
+                <label><input type="radio" name="price" value="all" checked> Any price</label>
+                <label><input type="radio" name="price" value="under-500"> Under ₹500</label>
+                <label><input type="radio" name="price" value="500-750"> ₹500 to ₹750</label>
+                <label><input type="radio" name="price" value="751-1000"> ₹751 to ₹1,000</label>
+                <label><input type="radio" name="price" value="over-1000"> Over ₹1,000</label>
+              </fieldset>
+              <fieldset>
+                <legend>Fragrance family</legend>
+                <label><input type="checkbox" name="family" value="floral"> Floral</label>
+                <label><input type="checkbox" name="family" value="fruity"> Fruity</label>
+                <label><input type="checkbox" name="family" value="woody"> Woody</label>
+                <label><input type="checkbox" name="family" value="spicy"> Spicy</label>
+                <label><input type="checkbox" name="family" value="fresh"> Fresh</label>
+                <label><input type="checkbox" name="family" value="sweet"> Sweet</label>
+              </fieldset>
+              <fieldset>
+                <legend>Mood</legend>
+                <label><input type="checkbox" name="mood" value="calm"> Calm &amp; Relaxation</label>
+                <label><input type="checkbox" name="mood" value="fresh"> Fresh &amp; Energising</label>
+                <label><input type="checkbox" name="mood" value="cosy"> Warm &amp; Cosy</label>
+                <label><input type="checkbox" name="mood" value="romantic"> Romantic &amp; Intimate</label>
+                <label><input type="checkbox" name="mood" value="focus"> Focus &amp; Clarity</label>
+              </fieldset>
+              <fieldset>
+                <legend>Highlights</legend>
+                <label><input type="checkbox" name="highlight" value="bestseller"> Bestsellers</label>
+                <label><input type="checkbox" name="highlight" value="new"> New arrivals</label>
+              </fieldset>
+            </form>
+          </aside>
+
+          <div class="shop__results">
+            <div class="shop__toolbar">
+              <p data-result-count aria-live="polite"></p>
+              <label>Sort by
+                <select data-sort>
+                  <option value="featured">Featured</option>
+                  <option value="price-low">Price: Low to High</option>
+                  <option value="price-high">Price: High to Low</option>
+                  <option value="new">New Arrivals</option>
+                </select>
+              </label>
+            </div>
+            <div class="chips" data-chips hidden></div>
+            <div class="product-grid" data-shop-grid></div>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- View 2: one product, shown for shop.html?product=... -->
+    <div class="container product-view" data-product-view hidden></div>
+
+  </main>
+
+  <site-footer></site-footer>
+</body>
+</html>
